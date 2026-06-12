@@ -1,0 +1,10 @@
+Console.Write("Введите первую цифру: ");
+int a = int.Parse(Console.ReadLine());
+Console.Write("Введите вторую цифру: ");
+int b = int.Parse(Console.ReadLine());
+Console.Write("Введите третью цифру: ");
+int c = int.Parse(Console.ReadLine());
+Console.Write("Введите четвертую цифру: ");
+int d = int.Parse(Console.ReadLine());
+int number = a * 1000 + b * 100 + c * 10 + d;
+Console.WriteLine($"Полученное число: {number}");
